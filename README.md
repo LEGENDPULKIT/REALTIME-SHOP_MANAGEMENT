@@ -8,7 +8,7 @@ Sigma is a comprehensive, real-time inventory and point-of-sale management syste
 - **Role-Based Access Control (RBAC):** Distinct views and permissions for Owners, Managers, and Staff.
 - **Multi-Branch Support:** Manage inventory, staff, and sales across multiple shop locations.
 - **Real-Time POS:** Fast point-of-sale system that instantly updates stock levels and activity logs.
-- **Rich Product Management:** Support for multi-image uploads (via ImgBB), barcode generation, and detailed descriptions.
+- **Rich Product Management:** Support for multi-image uploads (via ImgBB), barcode generation, and detailed descriptions. 
 - **Analytics & Reports:** Detailed insights into sales, top products, and employee performance (Owner only).
 - **Activity Logging:** Real-time auditing of every action taken in the system.
 
